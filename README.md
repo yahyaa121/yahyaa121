@@ -27,9 +27,11 @@ Fourth-year computer engineering student specializing in cybersecurity at the In
 
 | Project | Focus |
 | :--- | :--- |
+| [NoteVault DevSecOps](https://github.com/yahyaa121/notevault-devsecops) | Isolated Flask security lab, Semgrep SAST, OWASP ZAP DAST and Azure Pipelines |
 | [Parallel LCS](https://github.com/yahyaa121/parallel-lcs) | Sequential, MPI and CUDA implementations with correctness tests and benchmark comparisons |
 | [Parallel RSA](https://github.com/yahyaa121/parallel-rsa-cryptanalysis) | Applied cryptography and parallel evaluation of Fermat factorization |
 | [Huffman Compression](https://github.com/yahyaa121/huffman-compression) | C compression and decompression using a custom minimum heap |
+| [StockLux](https://github.com/yahyaa121/stocklux) | PHP MVC inventory and sales management using PDO |
 | [AURA](https://github.com/yahyaa121/AURA) | PHP e-commerce application |
 | [cabinetMedical](https://github.com/yahyaa121/cabinetMedical) | Java desktop application |
 
