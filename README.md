@@ -13,11 +13,7 @@ Application Security · DevSecOps · Network Security
 
 ## About me
 
-Hey, I'm Yahya! 👋
-
-I'm a cybersecurity student at UIR who enjoys figuring out how things work, why they break, and how to make them more secure. I'm happiest when I'm experimenting in a lab, exploring a new security tool, or turning something I've learned into an actual project.
-
-Always curious, always learning.
+Hey, I'm Yahya! 👋 A cybersecurity student at UIR who enjoys learning, experimenting and building things.
 
 ## Technical toolkit
 
