@@ -2,7 +2,7 @@
 
 # Yahya Hallal
 
-**Cybersecurity Engineering Student · UIR / ESIN · Morocco**
+**Cybersecurity Engineering Student · Morocco**
 
 [![GitHub](https://img.shields.io/badge/GitHub-yahyaa121-181717?style=flat-square&logo=github)](https://github.com/yahyaa121)
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-0F766E?style=flat-square)
