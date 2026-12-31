@@ -13,7 +13,7 @@ Application Security · DevSecOps · Network Security
 
 ## About me
 
-Cybersecurity student who enjoys exploring technology, solving problems and building things.
+Cybersecurity student enthusiastic about both offensive and defensive security.
 
 ## Technical toolkit
 
