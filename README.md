@@ -7,7 +7,6 @@
 Application Security · DevSecOps · Network Security
 
 [![GitHub](https://img.shields.io/badge/GitHub-yahyaa121-181717?style=flat-square&logo=github)](https://github.com/yahyaa121)
-![Education](https://img.shields.io/badge/Engineering-Class%20of%202028-0C4A6E?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-0F766E?style=flat-square)
 
 </div>
@@ -35,10 +34,6 @@ Fourth-year computer engineering student specializing in cybersecurity at the In
 | [AURA](https://github.com/yahyaa121/AURA) | PHP e-commerce application |
 | [cabinetMedical](https://github.com/yahyaa121/cabinetMedical) | Java desktop application |
 
-## Certifications & learning
-
-- Huawei HCIA-Datacom
-- OSCP preparation in progress
 
 ---
 
