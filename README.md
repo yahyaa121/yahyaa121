@@ -19,7 +19,7 @@ Fourth-year computer engineering student specializing in cybersecurity at the In
 
 | Security | Development & infrastructure |
 | :--- | :--- |
-| ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-334155?style=flat-square) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) |
+| ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-334155?style=flat-square) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-Basic-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
 | ![Semgrep](https://img.shields.io/badge/Semgrep-16A34A?style=flat-square) ![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-0C4A6E?style=flat-square) | ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square) |
 
 ## Selected projects
