@@ -5,6 +5,7 @@
 **Cybersecurity Engineering Student · Morocco**
 
 [![GitHub](https://img.shields.io/badge/GitHub-yahyaa121-181717?style=flat-square&logo=github)](https://github.com/yahyaa121)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Yayatov-6366F1?style=flat-square)](https://yayatov.pages.dev/)
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-0F766E?style=flat-square)
 
 </div>
